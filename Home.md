@@ -60,7 +60,12 @@
 .table tr:nth-child(odd) td{
   background:#d1ffd4;
 }
+/* hover whole row*/
 .table tr:hover td{
+  background:#f7f091;
+}
+/* hover a cell*/
+.table tr td:hover {
   background:#f7f091;
 }
 ```
