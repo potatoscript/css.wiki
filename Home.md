@@ -43,7 +43,7 @@
   width:98%;
 }
 .table th{
-	border:1px solid black;
+  border:1px solid black;
   font-size: 15px;
   text-align: center;
   padding:5px 5px 5px 5px;
@@ -64,7 +64,7 @@
   background:#f7f091;
 }
 ```
-
+[Home](#CSS-Tutorial-List)
 
 
 
