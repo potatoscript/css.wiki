@@ -4,7 +4,7 @@
 | [Flip Card](#Flip-Card) | |
 | [Table](#Table)||
 
-# Flip-Card
+## Flip-Card
 ```css
 .flip3D{ width:250px; height:250px; margin:10px; float:left; }
 .flip3D > .front{
@@ -35,12 +35,14 @@
 }
 ```
 [Home](#CSS-Tutorial-List)
-# Table
+## Table
+- set the table `max-width:100%;` and `white-space:nowrap;` can help you autofit your table width with its content
 ```css
 .table{
   font-family:"Tempus Sans ITC";
   border-collapse:collapse;
-  width:98%;
+  max-width:100%;
+  white-space:nowrap;
 }
 .table th{
   border:1px solid black;
