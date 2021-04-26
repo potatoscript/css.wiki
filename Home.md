@@ -49,6 +49,9 @@ p:nth-child(odd){
 table tr:nth-child(odd) td{
    backgound : yellow
 }
+#table_data tr td:nth-child(1){
+    background: #e7e7e7;
+}
 ```
 
 [Home](#home)
