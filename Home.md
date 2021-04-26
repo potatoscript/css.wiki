@@ -1,10 +1,12 @@
-# CSS-Tutorial-List
+### home
 | Title    | Remark  |
 | -------------| -----|
 | [Flip Card](#Flip-Card) | |
+| [pseudo-classes](#pseudo-classes)||
 | [Table](#Table)||
 
-## Flip-Card
+[home](#home)
+### Flip-Card
 ```css
 .flip3D{ width:250px; height:250px; margin:10px; float:left; }
 .flip3D > .front{
@@ -34,8 +36,23 @@
 	-ms-transform: perspective( 600px ) rotateY( 0deg );
 }
 ```
-[Home](#CSS-Tutorial-List)
-## Table
+
+[home](#home)
+### pseudo-classes
+```css
+p:nth-child(even){
+  background : yellow
+}
+p:nth-child(odd){
+  background : blue
+}
+table tr:nth-child(odd) td{
+   backgound : yellow
+}
+```
+
+[Home](#home)
+### Table
 - set the table `max-width:100%;` and `white-space:nowrap;` can help you autofit your table width with its content
 ```css
 .table{
