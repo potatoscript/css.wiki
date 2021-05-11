@@ -1,9 +1,56 @@
 ### home
 | Title    | Remark  |
 | -------------| -----|
+| [Animate](#Animate)||
+| [Button](#Button)||
 | [Flip Card](#Flip-Card) | |
+| [Legend](#Legend)|Legend and Fieldset|
 | [pseudo-classes](#pseudo-classes)||
+| [Select Option](#Select-Option)||
+| [Shadow](#Shadow)||
 | [Table](#Table)||
+
+[Home](#home)
+### Animate
+```css
+@-webkit-keyframes invalid2 {
+  from { background-color: red; }
+  to { background-color: inherit; }
+}
+@-moz-keyframes invalid2 {
+  from { background-color: red; }
+  to { background-color: inherit; }
+}
+@-o-keyframes invalid2 {
+  from { background-color: red; }
+  to { background-color: inherit; }
+}
+@keyframes invalid2 {
+  from { background-color: red; }
+  to { background-color: inherit; }
+}
+.invalid2 {
+  -webkit-animation: invalid2 1s infinite; /* Safari 4+ */
+  -moz-animation:    invalid2 1s infinite; /* Fx 5+ */
+  -o-animation:      invalid2 1s infinite; /* Opera 12+ */
+  animation:         invalid2 1s infinite; /* IE 10+ */
+}
+```
+
+[home](#home)
+### Button
+```css
+.limButton	{
+background: buttonface;
+border-top: 1px solid buttonhighlight;
+border-left: 1px solid buttonhighlight;
+border-bottom: 1px solid buttonshadow;
+border-right: 1px solid buttonshadow;
+padding: 1px;
+font: menu;
+cursor: default;
+}
+```
 
 [home](#home)
 ### Flip-Card
@@ -38,6 +85,32 @@
 ```
 
 [home](#home)
+### Legend
+```css
+fieldset{
+	border-radius:10px;
+	box-shadow: 0 0 10px rgba(0,0,0,.3);
+	background:#eeeeee;
+	border:2px groove threedface ;
+	padding-left:5px;
+	padding-right:5px;
+	padding-bottom:10px;
+	margin-left:5px;
+	margin-right:10px;
+	text-align:center;
+}
+legend{
+	background:#ffffff;
+	padding:3px 3px;
+	border: 1.5px groove threedface;
+	border-bottom:none;
+	box-shadow: inset 0 -5px 5px rgba(0,0,0,.2);
+	text-shadow: 1px 1px 2px rgba(0,0,0,.3);
+	font-weight: bold;
+}
+```@
+
+[home](#home)
 ### pseudo-classes
 ```css
 p:nth-child(even){
@@ -51,6 +124,31 @@ table tr:nth-child(odd) td{
 }
 #table_data tr td:nth-child(1){
     background: #e7e7e7;
+}
+```
+
+[Home](#home)
+### Select-Option
+```css
+select option:nth-child(odd)
+{
+    background-color: #acd8ff;
+
+}
+select option:hover {
+  background-color: black;
+	color:white;
+	font-weight: bold;
+}
+```
+
+
+[Home](#home)
+### Shadow
+```css
+.shadow{
+   border:2px groove threedface ;
+   box-shadow: 0 0 20px rgba(0,0,0,.5);
 }
 ```
 
