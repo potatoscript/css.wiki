@@ -9,6 +9,7 @@
 | [Select Option](#Select-Option)||
 | [Shadow](#Shadow)||
 | [Table](#Table)||
+| [Table col color](#Table-col-color)||
 | [Table row color](#Table-row-color)||
 
 [Home](#home)
@@ -191,8 +192,7 @@ select option:hover {
 }
 ```
 [Home](#CSS-Tutorial-List)
-
-### Table-row-color
+### Table-col-color
 ```css
 #table_data_main tr td:first-child {
 	background:#dfffd1;
@@ -223,6 +223,16 @@ select option:hover {
 }
 ```
 
+[Home](#CSS-Tutorial-List)
+### Table-row-color
+```css
+#table_ptr tr:first-child + tr {
+    background: #fff0d8;
+}
+#table_ptr tr:first-child + tr + tr {
+    background: #fff0d8;
+}
+```
 
 
 
