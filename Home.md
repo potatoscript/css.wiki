@@ -233,6 +233,12 @@ select option:hover {
     background: #fff0d8;
 }
 ```
+- with range
+```css
+#table_ptr tr:nth-child(n+3):nth-child(-n+11) {
+    background-color: #FFFFCC;
+}
+```
 
 
 
