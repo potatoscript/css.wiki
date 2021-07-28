@@ -9,6 +9,7 @@
 | [Select Option](#Select-Option)||
 | [Shadow](#Shadow)||
 | [Table](#Table)||
+|[Table row color(#Table-row-color)]||
 
 [Home](#home)
 ### Animate
@@ -191,6 +192,36 @@ select option:hover {
 ```
 [Home](#CSS-Tutorial-List)
 
+#Table-row-color
+```css
+#table_data_main tr td:first-child {
+	background:#dfffd1;
+}
+#table_data_main tr td:first-child+td {
+	background:#fff0d8;
+}
+#table_data_main tr td:first-child+td+td {
+	background:#dfffd1;
+}
+#table_data_main tr td:first-child+td+td+td {
+	background:#fff0d8;
+}
+#table_data_main tr td:first-child+td+td+td+td {
+	background:#dfffd1;
+}
+#table_data_main tr td:first-child+td+td+td+td+td {
+	background:#dfffd1;
+}
+#table_data_main tr td:first-child+td+td+td+td+td+td {
+	background:#dfffd1;
+}
+#table_data_main  tr:nth-child(odd) td.locked_left{
+	background:#f2f2f2;
+}
+#table_data_main  tr:nth-child(odd) td.locked_left2{
+	background:#f2f2f2;
+}
+```
 
 
 
