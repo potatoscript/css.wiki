@@ -9,7 +9,7 @@
 | [Select Option](#Select-Option)||
 | [Shadow](#Shadow)||
 | [Table](#Table)||
-|[Table row color(#Table-row-color)]||
+| [Table row color](#Table-row-color)]||
 
 [Home](#home)
 ### Animate
