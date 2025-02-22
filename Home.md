@@ -5,7 +5,7 @@ CSS (Cascading Style Sheets) is a language that helps us style the web! You can 
 ---
 
 ### ✨ **Table of Contents** ✨
-1. [What is CSS?](#What-is-CSS)
+1. [What is CSS?](#what-is-css)
 2. [How to Use CSS](#How-to-Use-CSS)
 3. [Animate](#Animate)
 4. [Button Styles](#Button-Styles)
@@ -23,7 +23,8 @@ CSS (Cascading Style Sheets) is a language that helps us style the web! You can 
 
 ---
 
-### 📖 **What is CSS?** 📖
+### What is CSS 
+📖 
 CSS is a way to make your website beautiful! Just like you choose clothes to wear and style your hair, CSS helps you style the parts of your website.
 
 #### Example:
